@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kurulum Listesi</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%20%3E%20%3Cdefs%3E%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%233de0ff%22/%3E%20%3Cstop%20offset%3D%22.55%22%20stop-color%3D%22%237c5cff%22/%3E%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ff5ca8%22/%3E%20%3C/linearGradient%3E%20%3C/defs%3E%20%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22/%3E%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%2307101f%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%20%3Cpath%20d%3D%22M32%2014v23%22/%3E%20%3Cpath%20d%3D%22M22%2028l10%2010%2010-10%22/%3E%20%3Cpath%20d%3D%22M18%2044v3a5%205%200%200%200%205%205h18a5%205%200%200%200%205-5v-3%22/%3E%20%3C/g%3E%20%3C/svg%3E%20">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -20,6 +21,10 @@ body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font:16px/1
 @keyframes drift{to{transform:translate(9vmax,6vmax) scale(1.18)}}
 .aurora::after{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 50% 30%,#000 10%,transparent 70%);opacity:.5}
 main{max-width:980px;margin:0 auto;padding:72px 22px 170px}
+.brand{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:34px;font-weight:700;font-size:1.35rem;letter-spacing:-.02em;animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.mark{width:46px;height:46px;filter:drop-shadow(0 8px 22px rgba(124,92,255,.55))}
+.mark .arrow{animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(4px)}}
 .hero{text-align:center;margin-bottom:44px}
 h1{font-size:clamp(2.2rem,6.5vw,4.2rem);line-height:1.04;letter-spacing:-.03em;margin:0 0 16px;font-weight:700}
 h1 span{background:linear-gradient(100deg,var(--c1),var(--c2),var(--c3),var(--c1));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite}
@@ -46,9 +51,7 @@ h1 span{background:linear-gradient(100deg,var(--c1),var(--c2),var(--c3),var(--c1
 .tile:hover .ico{transform:rotate(-6deg) scale(1.1)}
 .txt{flex:1;min-width:0}
 .name{font-weight:700;font-size:1.05rem;padding-right:34px}
-.desc{color:var(--mute);font-size:.88rem;margin:2px 0 12px}
-.one{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:5px 14px;font:inherit;font-size:.85rem;cursor:pointer;transition:background .2s,border-color .2s}
-.one:hover{background:rgba(255,255,255,.1);border-color:var(--c1)}
+.desc{color:var(--mute);font-size:.88rem;margin:2px 0 0}
 .chk{position:absolute;top:16px;right:16px;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;transition:background .25s,border-color .25s}
 .chk svg{width:14px;height:14px;stroke:#04101a;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:20;stroke-dashoffset:20;transition:stroke-dashoffset .35s .05s}
 .tile:has(input:checked) .chk{background:var(--c1);border-color:var(--c1);animation:pop .4s cubic-bezier(.3,1.8,.5,1)}
@@ -81,6 +84,7 @@ button.main:hover:not(:disabled){background-position:100% 0;box-shadow:0 10px 30
 <body>
 <div class="aurora"><i></i><i></i><i></i></div>
 <main>
+  <div class="brand"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3de0ff"/><stop offset=".55" stop-color="#7c5cff"/><stop offset="1" stop-color="#ff5ca8"/></linearGradient></defs><rect width="64" height="64" rx="18" fill="url(#lg)"/><g fill="none" stroke="#07101f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><g class="arrow"><path d="M32 14v23"/><path d="M22 28l10 10 10-10"/></g><path d="M18 44v3a5 5 0 0 0 5 5h18a5 5 0 0 0 5-5v-3"/></g></svg><span>kurulum</span></div>
   <section class="hero">
     <h1>Format attın mı?<br><span>Tek tıkla hazır.</span></h1>
     <p>Lazım olanları seç. Hepsi resmi kaynaktan, en güncel sürümüyle gelir.</p>
@@ -119,11 +123,9 @@ function render(){
   list.innerHTML=Object.entries(groups).map(([c,items])=>`<div class="cat" data-cat>${esc(c)}</div><div class="grid">`+items.map(([a,i])=>`
     <label class="tile" style="--n:${n++}" data-i="${i}"><input type="checkbox" data-i="${i}">${CHECK}
       <span class="ico">${isUrl(a.icon)?`<img src="${esc(a.icon)}" alt="">`:esc(a.icon||'📦')}</span>
-      <span class="txt"><div class="name">${esc(a.name)}</div><div class="desc">${esc(a.description)}</div>
-      <button class="one" data-one="${i}" type="button">İndir</button></span>
+      <span class="txt"><div class="name">${esc(a.name)}</div><div class="desc">${esc(a.description)}</div></span>
     </label>`).join('')+'</div>').join('');
   list.querySelectorAll('input').forEach(c=>c.onchange=update);
-  list.querySelectorAll('[data-one]').forEach(b=>b.onclick=e=>{e.preventDefault();e.stopPropagation();get(apps[b.dataset.one])});
   list.querySelectorAll('.tile').forEach(t=>t.addEventListener('pointermove',e=>{const r=t.getBoundingClientRect();t.style.setProperty('--mx',e.clientX-r.left+'px');t.style.setProperty('--my',e.clientY-r.top+'px')}));
   update();
 }
