@@ -1,0 +1,44 @@
+{
+  "apps": [
+    {
+      "id": "chrome",
+      "name": "Google Chrome",
+      "description": "Google'ın resmi tarayıcısı. Link her zaman en güncel sürümü indirir.",
+      "category": "Tarayıcı",
+      "icon": "https://imgs.search.brave.com/Ieo1cAn8pW92GCp-UZmac0o_MLAM4EwPOXrf7jtS1DM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/Z29vZ2xlLmNvbS9j/aHJvbWUvc3RhdGlj/L2ltYWdlcy9jaHJv/bWUtbG9nby1tMTAw/LnN2Zw",
+      "url": "https://dl.google.com/chrome/install/latest/chrome_installer.exe"
+    },
+    {
+      "id": "revo-uninstaller",
+      "name": "Revo Uninstaller",
+      "description": "Detaylı uygulama kaldırma aracı",
+      "category": "Uygulama",
+      "icon": "https://imgs.search.brave.com/ao5ChL9vxUi32dOw3NTw6wu4xT8A6JUoBan7YDaTjdE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tYWx3/YXJldGlwcy5jb20v/YmxvZ3Mvd3AtY29u/dGVudC91cGxvYWRz/LzIwMjIvMDgvUmV2/by1Vbmluc3RhbGxl/ci0yMDIyLUxvZ28u/cG5n",
+      "url": "https://www.revouninstaller.com/start-freeware-download/"
+    },
+    {
+      "id": "7-zip",
+      "name": "7-zip",
+      "description": "Sıkıştırma aracı",
+      "category": "Uygulama",
+      "icon": "https://imgs.search.brave.com/8nBmfAI7CcTCi6nZXLvVGYpmYeX81Yt-ElmSFcfoU54/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVt/Yi53aWtpbWVkaWEu/b3JnL3dpa2lwZWRp/YS9jb21tb25zL3Ro/dW1iL2YvZjIvN3pp/cGxvZ28uc3ZnLzI1/MHB4LTd6aXBsb2dv/LnN2Zy5wbmc_dXRt/X3NvdXJjZT1lbi53/aWtpcGVkaWEub3Jn/JnV0bV9jYW1wYWln/bj1wYXJzZXImdXRt/X2NvbnRlbnQ9dGh1/bWJuYWls",
+      "url": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe"
+    },
+    {
+      "id": "rustdesk",
+      "name": "RustDesk",
+      "description": "Uzaktan başka bilgisayara bağlanmak için güvenli bir uygulama",
+      "category": "Uygulama",
+      "icon": "https://imgs.search.brave.com/kx2ahqHOD3z2gsrHNWa-BcRE89ZdTQ0KRLJuKFCn9e4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/anNkZWxpdnIubmV0/L2doL3NlbGZoc3Qv/aWNvbnMvc3ZnL3J1/c3RkZXNrLnN2Zw",
+      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.exe"
+    },
+    {
+      "id": "driver-store-explorer",
+      "name": "Driver Store Explorer",
+      "description": "Bilgisayardaki gereksiz eski sürücüleri kaldırmak için araç",
+      "category": "Uygulama",
+      "icon": "https://imgs.search.brave.com/qiMwKzxlSmGKgbNaobexRNOxZDQZ4YhZwjPAk8AzVY8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMwLm1ha2V1c2Vv/ZmltYWdlcy5jb20v/d29yZHByZXNzL3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDI2LzA1/LzE3NDA4MjEwODVf/ZHJpdmVyLXN0b3Jl/LWV4cGxvcmVyLWxv/Z28ucG5nP3E9NzAm/Zml0PWNvbnRhaW4m/dz00MjAmZHByPTE",
+      "url": "https://github.com/lostindark/DriverStoreExplorer/releases/download/v1.0.75/DriverStoreExplorer-v1.0.75.zip"
+    }
+  ]
+}
