@@ -2,7 +2,7 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>Kurulum Listesi</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%20%3E%20%3Cdefs%3E%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%233de0ff%22/%3E%20%3Cstop%20offset%3D%22.55%22%20stop-color%3D%22%237c5cff%22/%3E%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ff5ca8%22/%3E%20%3C/linearGradient%3E%20%3C/defs%3E%20%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2218%22%20fill%3D%22url%28%23g%29%22/%3E%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%2307101f%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%20%3Cpath%20d%3D%22M32%2014v23%22/%3E%20%3Cpath%20d%3D%22M22%2028l10%2010%2010-10%22/%3E%20%3Cpath%20d%3D%22M18%2044v3a5%205%200%200%200%205%205h18a5%205%200%200%200%205-5v-3%22/%3E%20%3C/g%3E%20%3C/svg%3E%20">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -10,7 +10,10 @@
 <style>
 :root{--bg:#070b16;--ink:#eaf0ff;--mute:#8d9ab8;--line:rgba(255,255,255,.09);--glass:rgba(255,255,255,.05);--c1:#3de0ff;--c2:#7c5cff;--c3:#ff5ca8}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;touch-action:pan-x pan-y;-webkit-text-size-adjust:100%}
+body,body *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+.search input{-webkit-user-select:text;user-select:text}
+img,svg{-webkit-user-drag:none;user-drag:none}
 body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font:16px/1.5 "Space Grotesk","Segoe UI",system-ui,sans-serif;overflow-x:hidden}
 /* hareketli arka plan */
 .aurora{position:fixed;inset:0;z-index:-1;overflow:hidden}
@@ -106,6 +109,14 @@ button.main:hover:not(:disabled){background-position:100% 0;box-shadow:0 10px 30
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 <script>
 const $=id=>document.getElementById(id);
+// yakınlaştırmayı ve seçmeyi engelle
+const stop=e=>e.preventDefault();
+addEventListener('wheel',e=>{if(e.ctrlKey)e.preventDefault()},{passive:false});
+addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&['+','-','=','_','0'].includes(e.key))e.preventDefault()});
+['gesturestart','gesturechange','gestureend','dragstart'].forEach(t=>addEventListener(t,stop,{passive:false}));
+document.addEventListener('touchmove',e=>{if(e.touches.length>1)e.preventDefault()},{passive:false});
+document.addEventListener('selectstart',e=>{if(!e.target.closest||!e.target.closest('input'))e.preventDefault()});
+let lastTap=0;document.addEventListener('touchend',e=>{const t=Date.now();if(t-lastTap<300)e.preventDefault();lastTap=t},{passive:false});
 const list=$('list'),info=$('info'),dl=$('dl'),bat=$('bat'),allBtn=$('all'),cnt=$('n'),prog=$('prog'),q=$('q'),empty=$('empty');
 let apps=[],proxy='',busy=false;
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
