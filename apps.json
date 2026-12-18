@@ -39,6 +39,14 @@
       "category": "Uygulama",
       "icon": "https://imgs.search.brave.com/qiMwKzxlSmGKgbNaobexRNOxZDQZ4YhZwjPAk8AzVY8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMwLm1ha2V1c2Vv/ZmltYWdlcy5jb20v/d29yZHByZXNzL3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDI2LzA1/LzE3NDA4MjEwODVf/ZHJpdmVyLXN0b3Jl/LWV4cGxvcmVyLWxv/Z28ucG5nP3E9NzAm/Zml0PWNvbnRhaW4m/dz00MjAmZHByPTE",
       "url": "https://github.com/lostindark/DriverStoreExplorer/releases/download/v1.0.75/DriverStoreExplorer-v1.0.75.zip"
+    },
+    {
+      "id": "driver-booster",
+      "name": "Driver Booster",
+      "description": "Tüm sürücüleri otomatik kuran araç",
+      "category": "Uygulama",
+      "icon": "https://imgs.search.brave.com/_S4SwMoiD5zTsw3m9D2k1HGW519IiqD0jt6AZc-Z6QY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/aW9iaXQuY29tL3Rw/bC9pbWFnZXMvcHJv/ZHVjdC1pY29ucy9k/Yl85Ni5wbmc",
+      "url": "https://www.iobit.com/downloadcenter.php?product=driver-booster-free-new&insur=en_db"
     }
   ]
 }
